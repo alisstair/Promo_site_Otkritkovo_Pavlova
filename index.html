@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ОТКРЫТКОВО</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="top">
+        <div class="container">
+
+            <header class="header">
+                <a href="#" class="logo">
+                    <span class="logo__icon"><img src="img/иконка.png" alt=""></span>
+                    <span class="logo__text">ОТКРЫТКОВО</span>
+                </a>
+
+                <nav class="nav">
+                    <a href="#about" class="nav__link">О нас</a>
+                    <a href="#faq" class="nav__link">FAQ</a>
+                </nav>
+
+                <a href="#download" class="header__btn">
+                    <span class="header__btn-text">Скачать</span>
+                    <img class="header__btn-img" src="img/скачать.png" alt="Скачать">
+                </a>
+            </header>
+
+            <section class="hero" id="about">
+                <div class="postcard" id="postcard">
+                    <div class="postcard__inner">
+                        <div class="postcard__face postcard__front">
+                            <div class="postcard__left">
+                                <span class="postcard__hint">↺ нажмите, чтобы перевернуть</span>
+                                <h1 class="postcard__title">ОТКРЫТКОВО</h1>
+                                <p class="postcard__subtitle">
+                                    Знакомьтесь и&nbsp;отправляйте открытки по&nbsp;всему миру
+                                </p>
+                                <a href="#download" class="download-btn">
+                                    <span>Скачать</span>
+                                    <span class="download-btn__arrow"><span class="arrow-ic">↑</span></span>
+                                </a>
+                            </div>
+                            <img class="postcard__deco" src="img/7.png" alt="">
+                        </div>
+
+                        <div class="postcard__face postcard__back">
+                            <img src="img/postcard.png" alt="Открытка — лицевая сторона">
+                            <span class="postcard__hint postcard__hint--back">↺ нажмите, чтобы перевернуть обратно</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#features" class="scroll-down" aria-label="Вниз">↓</a>
+            </section>
+        </div>
+    </div>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Не просто приложение<br>для&nbsp;поиска собеседников</h2>
+
+            <div class="features__carousel">
+                <div class="features__arrows">
+                    <button class="arrow-btn" id="featPrev" aria-label="Назад"><span class="arrow-ic">↑</span></button>
+                    <button class="arrow-btn" id="featNext" aria-label="Вперёд"><span class="arrow-ic">↑</span></button>
+                </div>
+
+                <div class="features__track" id="featTrack">
+                    <div class="features__inner" id="featInner">
+                        <article class="feature-card">
+                            <div class="feature-card__preview">
+                                <img src="img/0.png" alt="Находите друзей">
+                            </div>
+                            <h3 class="feature-card__title">Находите друзей</h3>
+                            <p class="feature-card__text">Со&nbsp;всего мира или&nbsp;с&nbsp;соседнего города</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-card__preview">
+                                <img src="img/1.png" alt="Изучайте новые языки">
+                            </div>
+                            <h3 class="feature-card__title">Изучайте новые языки</h3>
+                            <p class="feature-card__text">Если нет такой цели, всегда можно включить авто-перевод</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-card__preview">
+                                <img src="img/2.png" alt="Кастомизируйте профиль">
+                            </div>
+                            <h3 class="feature-card__title">Кастомизируйте профиль</h3>
+                            <p class="feature-card__text">Покупайте за&nbsp;игровую валюту интересные решения на&nbsp;свой вкус</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-card__preview">
+                                <img src="img/3.jpg" alt="Умный подбор">
+                            </div>
+                            <h3 class="feature-card__title">Умный подбор</h3>
+                            <p class="feature-card__text">Рекомендуем собеседников по&nbsp;языку, полу, увлечениям и&nbsp;возрасту</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-card__preview">
+                                <img src="img/4.png" alt="Челленджи и задания">
+                            </div>
+                            <h3 class="feature-card__title">Челленджи и задания</h3>
+                            <p class="feature-card__text">Ежедневные и&nbsp;еженедельные задания для&nbsp;языковой практики</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-card__preview">
+                                <img src="img/5.png" alt="Статистика">
+                            </div>
+                            <h3 class="feature-card__title">Статистика</h3>
+                            <p class="feature-card__text">Следите за&nbsp;статусами открыток: отправлено, готовится, в&nbsp;пути</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how">
+        <div class="container">
+            <h2 class="section-title">Как это работает</h2>
+            <p class="section-subtitle">Пять простых шагов от&nbsp;первого свайпа до&nbsp;получения первой открытки</p>
+
+            <div class="wheel-viewport" id="wheel">
+                <div class="wheel-line"></div>
+                <div class="wheel-center" id="wheelCenter"></div>
+            </div>
+
+            <div class="wheel-dots" id="wheelDots"></div>
+        </div>
+    </section>
+
+    <section class="examples">
+        <div class="container">
+            <h2 class="section-title">Примеры открыток</h2>
+
+            <div class="slider" id="exSlider">
+                <div class="slider__track" id="exTrack"></div>
+            </div>
+
+            <div class="dots" id="exDots"></div>
+        </div>
+    </section>
+
+    <section class="download-cta" id="download">
+        <div class="container">
+            <div class="download-cta__box">
+                <img class="download-cta__img" src="img/скачивайте.png" alt="">
+                <p class="download-cta__small">ОТКРЫТКОВО</p>
+                <h2 class="download-cta__title">Скачивайте прямо сейчас</h2>
+                <p class="download-cta__text">Станьте частью большого сообщества и&nbsp;найдите единомышленников</p>
+                <div class="download-cta__buttons">
+                    <a href="#" class="store-btn">
+                        <img class="store-btn__icon" src="img/app%20store.png" alt="">
+                        <span>App Store</span>
+                    </a>
+                    <a href="#" class="store-btn">
+                        <img class="store-btn__icon" src="img/windows.png" alt="">
+                        <span>Windows</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">FAQ</h2>
+            <p class="section-subtitle">Ответы на часто задаваемые вопросы</p>
+
+            <div class="faq__list">
+                <details class="faq__item">
+                    <summary>Что такое Открытково?<span class="faq__chevron"><img src="img/arrow.png" alt=""></span></summary>
+                    <div class="faq__answer">Это сервис для&nbsp;поиска друзей и&nbsp;знакомств по&nbsp;интересам, типу личности и&nbsp;другим параметрам совместимости. В&nbsp;отличие от&nbsp;классических дейтинг-приложений, у&nbsp;нас можно не&nbsp;только переписываться, но&nbsp;и&nbsp;обмениваться настоящими бумажными открытками по&nbsp;почте.</div>
+                </details>
+                <details class="faq__item">
+                    <summary>С&nbsp;какого возраста можно пользоваться приложением?<span class="faq__chevron"><img src="img/arrow.png" alt=""></span></summary>
+                    <div class="faq__answer">Регистрация доступна пользователям старше 18&nbsp;лет. При&nbsp;регистрации указывается дата рождения, которая проверяется автоматически.</div>
+                </details>
+                <details class="faq__item">
+                    <summary>Что такое марки?<span class="faq__chevron"><img src="img/arrow.png" alt=""></span></summary>
+                    <div class="faq__answer">Марки — это валюта внутри приложения, которую можно заработать, выполняя задания и&nbsp;получая достижения. На&nbsp;них можно купить украшения для&nbsp;профиля.</div>
+                </details>
+                <details class="faq__item">
+                    <summary>Не нашли ответа на&nbsp;свой вопрос?<span class="faq__chevron"><img src="img/arrow.png" alt=""></span></summary>
+                    <div class="faq__answer">Если здесь нет ответа на&nbsp;ваш вопрос, напишите нам на&nbsp;почту support@postcrossing.ru</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <div class="back-top-wrap">
+        <a href="#" class="back-top">
+            <span>Вернуться наверх</span>
+            <span class="back-top__arrow">↑</span>
+        </a>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <a href="#" class="logo">
+                    <span class="logo__icon"><img src="img/иконка.png" alt=""></span>
+                    <span class="logo__text">ОТКРЫТКОВО</span>
+                </a>
+
+                <p class="footer__credit">Design by Pavlova Anna</p>
+
+                <div class="footer__socials">
+                    <a href="#" class="footer__social"><img src="img/vk.png" alt="VK"></a>
+                    <a href="#" class="footer__social"><img src="img/discord.png" alt="Discord"></a>
+                    <a href="#" class="footer__social"><img src="img/pinterest.png" alt="Pinterest"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
